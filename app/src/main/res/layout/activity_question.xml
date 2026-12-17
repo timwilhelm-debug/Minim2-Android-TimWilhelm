@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:fillViewport="true"
+  android:background="@drawable/escape_background">
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="28dp">
+    <TextView
+      style="@style/EscapeLabel"
+      android:layout_marginTop="24dp"
+      android:text="EETAC ESCAPE" />
+    <TextView
+      style="@style/EscapeTitle"
+      android:layout_marginTop="16dp"
+      android:text="Consulta" />
+    <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="24dp"
+      android:orientation="vertical"
+      android:background="@drawable/escape_panel"
+      android:padding="22dp">
+      <EditText
+        android:id="@+id/editDate"
+        style="@style/EscapeField"
+        android:hint="Data (dd/mm/aaaa)"
+        android:inputType="text" />
+      <EditText
+        android:id="@+id/editTitle"
+        style="@style/EscapeField"
+        android:hint="Títol"
+        android:inputType="text" />
+      <EditText
+        android:id="@+id/editMessage"
+        style="@style/EscapeField"
+        android:layout_height="120dp"
+        android:gravity="top"
+        android:singleLine="false"
+        android:hint="Missatge"
+        android:inputType="textMultiLine" />
+      <EditText
+        android:id="@+id/editSender"
+        style="@style/EscapeField"
+        android:hint="Remitent"
+        android:inputType="text" />
+      <Button
+        android:id="@+id/buttonSend"
+        style="@style/EscapeButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Enviar consulta" />
+      <Button
+        android:id="@+id/buttonBack"
+        style="@style/EscapeNav"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Tornar" />
+      <TextView
+        android:id="@+id/textStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#FFBC64"
+        android:textSize="13sp" />
+    </LinearLayout>
+  </LinearLayout>
+</ScrollView>
